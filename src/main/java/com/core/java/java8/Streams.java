@@ -19,7 +19,7 @@ public class Streams {
                 .collect(Collectors.toList());
 
         System.out.println(evens);
-        System.out.println(nums.stream().filter(s->s%2==0).count());
+        System.out.println(nums2.stream().filter(s->s%2==0).count());
 
 
         List<List<Integer>> groups = Arrays.asList(
